@@ -260,7 +260,3 @@ WebShield logs request metadata for defensive review. It avoids sensitive header
 ## Disclaimer
 
 This project is for defensive learning, school assignments, and authorized administration only. Do not use it for exploitation, evasion, credential theft, malware, phishing, brute-force attacks, DDoS activity, or unauthorized access.
-
-## License
-
-Released under the MIT License.
