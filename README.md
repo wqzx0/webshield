@@ -1,6 +1,6 @@
 # WebShield
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-555555) ![Type](https://img.shields.io/badge/Type-FastAPI-555555) ![Version](https://img.shields.io/badge/Version-1.0.0-555555)
+![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-FastAPI-555555) ![Version](https://img.shields.io/badge/Version-1.0.0-555555)
 
 An educational FastAPI middleware layer for defensive web application monitoring and request filtering. Developed by [wqzx0](https://github.com/wqzx0).
 
@@ -13,7 +13,9 @@ An educational FastAPI middleware layer for defensive web application monitoring
 
 ## Quick start
 
-Requires Python 3.10+ and the listed dependencies.
+Recommended interpreter: Python 3.15.3 (`.python-version`).
+
+Requires Python 3.15+ and the listed dependencies.
 
 ```bash
 git clone https://github.com/wqzx0/webshield.git
